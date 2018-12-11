@@ -98,8 +98,8 @@ As stated earlier, an Angular application is comprised of a set of components an
                                -> Welcome Component
                               |
  index.html -> App Component->|-> Product List Component ---
-                              |                             | --> Star Component
-                              |                             |  
+                              |           |                  | --> Star Component
+                              |           V                  |  
                                -> Product Detail Component---
 
 ```
