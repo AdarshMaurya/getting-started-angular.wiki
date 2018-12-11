@@ -316,6 +316,9 @@ To keep these terms straight, I'll refer to the ES2015 modules as ES modules and
 - We covered ES modules and how TypeScript uses ES module syntax to export and import functionality from our ES modules. We introduced Angular modules and how they organize our application and promote application boundaries. 
 - We call the architecture for the sample application that we are building that we outlined in the first module. 
 ```
+                              Application Architecture
+
+
                                -> Welcome Component
                               |
  index.html -> App Component->|-> Product List Component ---
