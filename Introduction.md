@@ -101,6 +101,8 @@ As stated earlier, an Angular application is comprised of a set of components an
                               |           |                  | --> Star Component
                               |           V                  |  
                                -> Product Detail Component---
+               Product Data
+                 Service
 
 ```
 For the welcome page we'll build a welcome component. For the product list page, we'll build a product list component. Recall that we had a nice visual display of stars for our ratings. We want to reuse that feature so we'll build a separate nestable star component. Clicking on a product in the product list page displayed the product detail. We'll build a component for that as well and reuse the star component. Then we need an app component that ties our application pieces together. And our application gets data so we'll want a product data service. Lastly, we need the obligatory index.html file. We'll build the basics of each of these pieces and learn how to organize them into Angular modules as we journey through this tutorial.
