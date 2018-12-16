@@ -12,7 +12,7 @@ Welcome to Angular: Getting Started. In this tutorial, you will learn how to cre
 8. [Building Nested Components](https://github.com/AdarshMaurya/getting-started-angular/wiki/Building-Nested-Components)
 9. [Services and Dependency Injection](https://github.com/AdarshMaurya/getting-started-angular/wiki/Services-and-Dependency-Injection)
 10. [Retrieving Data using HTTP](https://github.com/AdarshMaurya/getting-started-angular/wiki/Retrieving-Data-Using-HTTP)
-11.[ Navigating and Routing Basics](https://github.com/AdarshMaurya/getting-started-angular/wiki/Navigation-and-Routing-Basics)
+11. [Navigating and Routing Basics](https://github.com/AdarshMaurya/getting-started-angular/wiki/Navigation-and-Routing-Basics)
 12. [Navigating and Routing Additional Techniques](https://github.com/AdarshMaurya/getting-started-angular/wiki/Navigation-and-Routing-Additional-Techniques)
 13. [Angular Modules](https://github.com/AdarshMaurya/getting-started-angular/wiki/Angular-Modules)
 14. [Building, Testing, and Deploying with the CLI](https://github.com/AdarshMaurya/getting-started-angular/wiki/Building,-Testing,-and-Deploying-with-the-CLI)
